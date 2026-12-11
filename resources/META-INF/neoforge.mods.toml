@@ -1,0 +1,57 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="bod_controller_companion"
+version="2.0.1"
+displayName="Book of Dragons: Controller Companion"
+authors="tay"
+description='''Controller support for Book of Dragons and FAUNA Engine without touching their jars.
+
+The right stick steers flight, climbing and the free camera exactly like the mouse does. The taming QTE and flight boost see the controller, the dragons' key handlers run under Controlify, and the dragon book gets a cursor and wheel-like scrolling. Dragon buttons are Controlify's own bindings.'''
+
+[[dependencies.bod_controller_companion]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bod_controller_companion]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bod_controller_companion]]
+modId="bookofdragons"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.bod_controller_companion]]
+modId="faunaengine"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.bod_controller_companion]]
+modId="controlify"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.bod_controller_companion]]
+modId="cloth_config"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[mixins]]
+config = "bod_controller_companion.mixins.json"

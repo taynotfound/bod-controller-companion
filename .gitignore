@@ -1,0 +1,4 @@
+build/
+*.jar
+!backup/*.jar
+__pycache__/

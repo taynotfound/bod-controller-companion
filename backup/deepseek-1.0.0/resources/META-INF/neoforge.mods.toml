@@ -1,0 +1,59 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="bod_controller_companion"
+version="1.0.0"
+displayName="Book of Dragons: Controller Companion"
+authors="tay"
+description='''Adds controller support to Book of Dragons and FAUNA Engine without touching their jars.
+
+Riding movement and the taming QTE read the player's live input, controller look steers flight, dragon sprint uses the same button as player sprint, dismount uses the same button as player sneak, grab/pet, secondary ability, free camera and target lock get their own rebindable controller buttons, the dragon book gets a real cursor and wheel-like right-stick scrolling under Controlify, and the release button no longer hides itself behind a popup on touchscreens.
+
+Because it is a separate companion mod, updating Book of Dragons or FAUNA Engine does not remove it.'''
+
+[[dependencies.bod_controller_companion]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bod_controller_companion]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bod_controller_companion]]
+modId="bookofdragons"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.bod_controller_companion]]
+modId="faunaengine"
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.bod_controller_companion]]
+modId="controlify"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.bod_controller_companion]]
+modId="cloth_config"
+type="optional"
+versionRange="*"
+ordering="NONE"
+side="CLIENT"
+
+[[mixins]]
+config = "bod_controller_companion.mixins.json"

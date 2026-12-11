@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "net.tay.bodcontroller.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "priority": 2000,
+  "client": [
+    "MouseHandlerMixin",
+    "BookScrollMixin",
+    "DragonPageSpreadMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
