@@ -1,3 +1,5 @@
+![Book of Dragons: Controller Companion](docs/images/banner.png)
+
 # Book of Dragons: Controller Companion
 
 A client add-on for **Book of Dragons** + **FAUNA Engine** on NeoForge 1.21.1 that makes riding,
@@ -25,6 +27,20 @@ used to track down a rare "flight stops responding" report.
 
 A separate NeoForge mod that makes Book of Dragons and FAUNA Engine work with a controller
 (Controlify) without editing either jar. Updating BoD / FAUNA keeps it installed.
+
+## Screenshots
+
+![What it does](docs/images/features.png)
+
+![Dragon buttons on a controller](docs/images/controls.png)
+
+| Settings (Mods > this mod > Config) | Controller input test |
+| --- | --- |
+| ![Flight settings](docs/images/config.png) | ![Controller input test](docs/images/test.png) |
+
+The two screens are renders of the mod's own screens, not in-game captures.
+
+![Nosedive in 1.0 vs 2.0, from FlightSimTest](docs/images/nosedive.png)
 
 ## What 2.0 fixes (vs. the 1.0 DeepSeek build, kept in `backup/deepseek-1.0.0`)
 
