@@ -1,4 +1,27 @@
-# Book of Dragons: Controller Companion 2.0
+# Book of Dragons: Controller Companion
+
+A client add-on for **Book of Dragons** + **FAUNA Engine** on NeoForge 1.21.1 that makes riding,
+taming and flying dragons work with a controller through **Controlify**. Built for a handheld
+(ROG Ally), works with any gamepad. It does not modify either mod's jar, so updating them keeps it installed.
+
+## Requirements
+
+| | Version tested |
+| --- | --- |
+| Minecraft | 1.21.1 |
+| NeoForge | 21.1.x |
+| Book of Dragons | 1.4.2 |
+| FAUNA Engine | 1.3 |
+| Controlify | 3.0.1 |
+| Cloth Config | any for 1.21.1 |
+
+## Install
+
+Download `bod_controller_companion-<version>.jar` from [Releases](../../releases) and put it in your
+instance's `mods` folder, then set the dragon buttons in Controlify (see [Dragon buttons](#dragon-buttons)).
+
+Version 2.0.1 also writes `[BoD flight]` diagnostic lines to `latest.log` (setting `flightDiagnostics`),
+used to track down a rare "flight stops responding" report.
 
 A separate NeoForge mod that makes Book of Dragons and FAUNA Engine work with a controller
 (Controlify) without editing either jar. Updating BoD / FAUNA keeps it installed.
@@ -28,7 +51,7 @@ A separate NeoForge mod that makes Book of Dragons and FAUNA Engine work with a 
 ## Dragon buttons
 
 These are **Controlify's own bindings**: Controlify > Controller > Controls, "Book of Dragons" section.
-Current setup in this instance: inventory = Y/north, primary = LT, secondary = RT, grab = D-pad left,
+Set them once there. The author's setup: inventory = Y/north, primary = LT, secondary = RT, grab = D-pad left,
 free camera = X/west (shared with Veinminer), dragon sprint/brake = L3, dismount = R3.
 Target lock is unbound, set it there if you want it.
 
@@ -48,6 +71,8 @@ python3 build.py --test            # build + run all tests
 python3 build.py --test --install  # install into the Prism instance only if tests pass
 ```
 
+`build.py` compiles against the jars of a Prism Launcher instance (Java 21 JDK, no Gradle or downloads).
+
 Tests (`test/`, no game launch, no downloads):
 
 * `LookRouterTest`, `MoveMirrorTest`: the routing and key-mirror logic. Compiled without Minecraft on
@@ -61,3 +86,7 @@ Tests (`test/`, no game launch, no downloads):
   a failure names exactly what changed.
 
 Not covered by tests: actually playing. That needs an in-game check.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Not affiliated with the Book of Dragons, FAUNA Engine or Controlify teams.
